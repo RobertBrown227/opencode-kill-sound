@@ -1,0 +1,63 @@
+{
+  "name": "kill-sound",
+  "version": "0.2.0",
+  "private": true,
+  "description": "OpenCode plugin that plays a chosen sound when a session finishes a turn: configurable sound file, desktop sound picker, volume and mute, with a bundled BF1 body-kill sound.",
+  "license": "MIT",
+  "author": "Robert Brown",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "sound",
+    "notification"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RobertBrown227/opencode-kill-sound.git"
+  },
+  "homepage": "https://github.com/RobertBrown227/opencode-kill-sound#readme",
+  "bugs": {
+    "url": "https://github.com/RobertBrown227/opencode-kill-sound/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "dist",
+    "sounds",
+    "src",
+    "index.ts",
+    "tsconfig.json",
+    "tsconfig.server.json",
+    "vite.config.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "npm run build:server && npm run build:gui",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:gui": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "effect": "4.0.6",
+    "solid-js": "1.9.17",
+    "typescript": "^5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-solid": "2.11.10"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

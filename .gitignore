@@ -1,0 +1,6 @@
+node_modules/
+share/
+coverage/
+*.log
+*.tgz
+.DS_Store
